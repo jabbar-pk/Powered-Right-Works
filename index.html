@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Powered Right Works — Smart Electrical Solutions</title>
+  <meta name="description"
+    content="Professional domestic electrical installation & integrated kitchen appliance specialists in London & Kent. Lead specialist Osama offers cooker, oven, washing machine, dishwasher installation, cabling, plumbing and safety testing.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- --- FLOATING LIQUID BLUR BACKDROPS --- -->
+  <div class="liquid-blur-container">
+    <div class="liquid-blur blur-1"></div>
+    <div class="liquid-blur blur-2"></div>
+    <div class="liquid-blur blur-3"></div>
+  </div>
+
+  <!-- --- FLOATING PINNED WHATSAPP BADGE --- -->
+  <a href="https://wa.me/447428259945" target="_blank" class="whatsapp-floating" title="Chat on WhatsApp">
+    <img src="Graphics/Whatsapp icon.png" alt="WhatsApp" class="whatsapp-icon-img">
+  </a>
+
+  <!-- --- PERSISTENT STICKY HEADER (FLOATING ON TOP) --- -->
+  <header>
+    <div class="logo-container">
+      <a href="#" class="logo-link" data-tab="home" title="Powered Right Works - Home">
+        <img src="Graphics/Powered Right Works Logo.png" alt="Powered Right Works Logo" class="logo-img">
+      </a>
+    </div>
+
+    <nav>
+      <a class="nav-link active" data-tab="home">Home</a>
+      <a class="nav-link" data-tab="services">Services</a>
+      <a class="nav-link" data-tab="areas">Areas Coverage</a>
+      <a class="nav-link" data-tab="aboutme">About Me</a>
+      <a href="tel:+447428259945" class="cta-call-header">
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"
+          style="margin-top: -2px;">
+          <path
+            d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z" />
+        </svg>
+        Call Now
+      </a>
+    </nav>
+
+    <button class="mobile-menu-toggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- --- GLOBAL BACKGROUND ANIMATION LAYERS --- -->
+  <div class="bg-canvas-container">
+    <canvas id="home-canvas"></canvas>
+
+    <div class="services-slideshow">
+      <img src="04 Services we provide/Image (1).jpeg" alt="Service 1" class="slide-img active">
+      <img src="04 Services we provide/Image (2).jpeg" alt="Service 2" class="slide-img">
+      <img src="04 Services we provide/Image (3).jpeg" alt="Service 3" class="slide-img">
+      <img src="04 Services we provide/Image (5).jpeg" alt="Service 5" class="slide-img">
+      <img src="04 Services we provide/Image (6).jpeg" alt="Service 6" class="slide-img">
+      <img src="04 Services we provide/Image (7).jpeg" alt="Service 7" class="slide-img">
+    </div>
+
+    <img src="05 Areas we cover/Van Powered Rights.png" alt="Areas Coverage Van" class="areas-bg">
+    <canvas id="about-canvas"></canvas>
+  </div>
+
+  <!-- --- FULLSCREEN IMAGE SEQUENCE PRELOADER --- -->
+  <div id="preloader">
+    <canvas id="preloader-canvas"></canvas>
+  </div>
+
+  <!-- --- MAIN PAGES CONTENT --- -->
+  <main>
+
+    <!-- === A. HOME TAB === -->
+    <section id="home" class="tab-content">
+      <div class="container">
+
+        <!-- SECTION 1 — HERO / WELCOME -->
+        <div class="home-section hero-layout" style="margin-top: 20px;">
+          <div class="hero-content glass-panel reveal-on-scroll">
+            <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+              <span class="capsule-tag blue">Professional Installation</span>
+              <span class="capsule-tag accent">Fully Tested</span>
+              <span class="capsule-tag blue">Safe Electrical Connections</span>
+              <span class="capsule-tag accent">London & Kent Coverage</span>
+            </div>
+            <h1 class="hero-title">Professional Kitchen Appliance
+              Installation & <span class="accent-glow">Electrical Solutions</span></h1>
+            <p class="hero-description">
+              Powered Right Works provides professional kitchen appliance installation, integrated appliance fitting,
+              electrical connections, testing, and commissioning throughout London and Kent. Every installation is
+              completed with precision, safety, and full compliance with UK electrical standards.
+            </p>
+            <div class="action-btn-row">
+              <a href="tel:+447428259945" class="action-btn-home btn-primary-capsule">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                  <path
+                    d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z" />
+                </svg>
+                Call Now
+              </a>
+              <a href="#direct-booking-form" class="action-btn-home btn-glass-capsule"
+                onclick="document.getElementById('home').scrollTo({top: document.getElementById('booking-sec').offsetTop, behavior: 'smooth'});">Book
+                Installation</a>
+            </div>
+          </div>
+          <div></div>
+        </div>
+
+        <!-- SECTION 2 — WHY CHOOSE US -->
+        <div class="home-section reveal-on-scroll">
+          <div class="home-section-header">
+            <span class="capsule-tag blue">Premium Service Standards</span>
+            <h2 class="home-section-title">Reliable Service From Start to Finish</h2>
+            <p class="home-section-description">
+              From your first call to the final installation, Powered Right Works delivers a seamless experience built
+              on professionalism, precision, and attention to detail. Every appliance is installed, tested, and
+              commissioned to ensure safe operation and long-term reliability.
+            </p>
+          </div>
+
+          <div class="why-choose-grid">
+            <div class="glass-panel why-card reveal-on-scroll">
+              <h3 class="why-card-title">✦ Rapid Response</h3>
+              <p class="why-card-text">Immediate communication and prompt schedule slot allocation. We understand
+                appliance installations require quick completion.</p>
+            </div>
+            <div class="glass-panel why-card reveal-on-scroll">
+              <h3 class="why-card-title">✦ Experienced Specialist</h3>
+              <p class="why-card-text">Specialist connections managed by lead installer Osama. Bringing structural
+                cabinetry fitting and electrical hookups under one hand.</p>
+            </div>
+            <div class="glass-panel why-card reveal-on-scroll">
+              <h3 class="why-card-title">✦ Precision Installation</h3>
+              <p class="why-card-text">Meticulous alignment of appliance brackets, hinge tuning, levelling and flush
+                cabinet door fitting for premium aesthetics.</p>
+            </div>
+            <div class="glass-panel why-card reveal-on-scroll">
+              <h3 class="why-card-title">✦ Safety Testing</h3>
+              <p class="why-card-text">All cabling routes and connections undergo structural safety verification checks,
+                meeting BS 7671 safety regulations.</p>
+            </div>
+            <div class="glass-panel why-card reveal-on-scroll">
+              <h3 class="why-card-title">✦ Clean & Tidy Work</h3>
+              <p class="why-card-text">Respectful workspace care. We tidy cables, clean dust and packaging waste,
+                leaving your kitchen clean and immediately ready to use.</p>
+            </div>
+            <div class="glass-panel why-card reveal-on-scroll">
+              <h3 class="why-card-title">✦ Customer Satisfaction</h3>
+              <p class="why-card-text">Friendly professional checks and step-by-step demonstrations showing key
+                appliance operations before signing off.</p>
+            </div>
+          </div>
+
+          <div class="glass-panel reveal-on-scroll"
+            style="text-align: center; padding: 25px 40px; border-radius: 50px; max-width: 800px; margin: 0 auto; box-shadow: inset 0 1px 0 rgba(255,255,255,0.05);">
+            <p style="font-style: italic; font-size: 1.15rem; font-weight: 500; color: #fff;">
+              "Professional installation isn't just about connecting an appliance—it's about delivering complete peace
+              of mind."
+            </p>
+          </div>
+        </div>
+
+        <!-- SECTION 3 — WHAT WE INSTALL -->
+        <div class="home-section reveal-on-scroll">
+          <div class="home-section-header">
+            <span class="capsule-tag accent">Extensive Installation Scope</span>
+            <h2 class="home-section-title">Professional Appliance Installation</h2>
+            <p class="home-section-description">
+              We install a wide range of domestic kitchen appliances for homeowners, landlords, developers, and
+              renovation companies across London and Kent.
+            </p>
+          </div>
+
+          <div class="home-appliances-grid">
+            <div class="home-appliance-capsule reveal-on-scroll"><span class="home-appliance-icon">⚡</span> Electric
+              Cookers</div>
+            <div class="home-appliance-capsule reveal-on-scroll"><span class="home-appliance-icon">⚡</span> Built-in
+              Ovens</div>
+            <div class="home-appliance-capsule reveal-on-scroll"><span class="home-appliance-icon">⚡</span> Single &
+              Double Ovens</div>
+            <div class="home-appliance-capsule reveal-on-scroll"><span class="home-appliance-icon">💧</span> Integrated
+              Dishwashers</div>
+            <div class="home-appliance-capsule reveal-on-scroll"><span class="home-appliance-icon">💧</span> Washing
+              Machines</div>
+            <div class="home-appliance-capsule reveal-on-scroll"><span class="home-appliance-icon">💧</span> Washer
+              Dryers</div>
+            <div class="home-appliance-capsule reveal-on-scroll"><span class="home-appliance-icon">❄</span> Integrated
+              Fridges</div>
+            <div class="home-appliance-capsule reveal-on-scroll"><span class="home-appliance-icon">❄</span> Integrated
+              Freezers</div>
+            <div class="home-appliance-capsule reveal-on-scroll"><span class="home-appliance-icon">❄</span> Fridge
+              Freezers</div>
+            <div class="home-appliance-capsule reveal-on-scroll"><span class="home-appliance-icon">🔌</span> Electrical
+              Connections</div>
+            <div class="home-appliance-capsule reveal-on-scroll"><span class="home-appliance-icon">🛡</span> Testing &
+              Commissioning</div>
+          </div>
+
+          <div style="text-align: center;" class="reveal-on-scroll">
+            <a class="action-btn-home btn-glass-capsule" data-tab="services">View All Services</a>
+          </div>
+        </div>
+
+        <!-- SECTION 4 — OUR PROCESS -->
+        <div class="home-section reveal-on-scroll">
+          <div class="home-section-header">
+            <span class="capsule-tag blue">Structured Workflows</span>
+            <h2 class="home-section-title">Simple, Professional & Hassle-Free</h2>
+            <p class="home-section-description">
+              We make every installation straightforward, efficient, and stress-free.
+            </p>
+          </div>
+
+          <div class="process-timeline reveal-on-scroll">
+            <div class="process-step reveal-on-scroll">
+              <div class="process-step-num">1</div>
+              <div class="process-step-card">
+                <h4 class="process-step-title">Contact Us</h4>
+                <p class="process-step-desc">Reach out via call, email, or WhatsApp to share your installation
+                  requirements.</p>
+              </div>
+            </div>
+            <div class="process-step reveal-on-scroll">
+              <div class="process-step-num">2</div>
+              <div class="process-step-card">
+                <h4 class="process-step-title">Book Appointment</h4>
+                <p class="process-step-desc">We coordinate a convenient slot fitting your moving, build, or renovation
+                  schedule.</p>
+              </div>
+            </div>
+            <div class="process-step reveal-on-scroll">
+              <div class="process-step-num">3</div>
+              <div class="process-step-card">
+                <h4 class="process-step-title">Specialist Arrives</h4>
+                <p class="process-step-desc">Osama arrives equipped with testing instruments, structural fittings, and
+                  plumbing joints.</p>
+              </div>
+            </div>
+            <div class="process-step reveal-on-scroll">
+              <div class="process-step-num">4</div>
+              <div class="process-step-card">
+                <h4 class="process-step-title">Professional Installation</h4>
+                <p class="process-step-desc">The appliance is physically integrated, cabinet doors flush-aligned, and
+                  cabling cleanly secured.</p>
+              </div>
+            </div>
+            <div class="process-step reveal-on-scroll">
+              <div class="process-step-num">5</div>
+              <div class="process-step-card">
+                <h4 class="process-step-title">Safety Testing</h4>
+                <p class="process-step-desc">We run water feed inspections, drainage checks, and electrical safety
+                  validations (BS 7671).</p>
+              </div>
+            </div>
+            <div class="process-step reveal-on-scroll">
+              <div class="process-step-num">6</div>
+              <div class="process-step-card">
+                <h4 class="process-step-title">Clean Finish & Ready to Use</h4>
+                <p class="process-step-desc">A full workspace cleanup is completed, followed by a product demo showing
+                  how to operate it.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="process-contact-grid reveal-on-scroll">
+            <div class="glass-panel process-contact-card reveal-on-scroll">
+              <span class="capsule-tag accent">Call Us</span>
+              <h3 style="margin-top: 5px;">+44 7428 259945</h3>
+              <a href="tel:+447428259945" class="action-btn-home btn-primary-capsule"
+                style="margin-top: 10px; font-size: 0.8rem; padding: 10px 22px;">Call Now</a>
+            </div>
+            <div class="glass-panel process-contact-card reveal-on-scroll">
+              <span class="capsule-tag blue">Email Us</span>
+              <h3 style="margin-top: 5px; font-size: 1.15rem; word-break: break-all;">contact@poweredrightworks.com</h3>
+              <div style="display: flex; gap: 10px; margin-top: 10px;">
+                <a href="mailto:contact@poweredrightworks.com" class="action-btn-home btn-glass-capsule"
+                  style="font-size: 0.8rem; padding: 10px 20px;">Email</a>
+                <a href="https://wa.me/447428259945" target="_blank" class="action-btn-home btn-glass-capsule"
+                  style="font-size: 0.8rem; padding: 10px 20px; background: #25d366; color: white; border: none;">WhatsApp</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 5 — BOOK INSTALLATION -->
+        <div id="booking-sec" class="home-section reveal-on-scroll">
+          <div class="home-section-header">
+            <span class="capsule-tag blue">Swift Slot Coordination</span>
+            <h2 class="home-section-title">Book Your Installation Today</h2>
+            <p class="home-section-description">
+              Tell us about your appliance installation requirements and we'll contact you to arrange a convenient
+              appointment. Whether it's a single appliance or a complete kitchen installation, we're ready to help.
+            </p>
+          </div>
+
+          <div class="glass-panel reveal-on-scroll" style="max-width: 900px; margin: 0 auto; padding: 40px 30px;">
+            <div class="booking-form-box">
+
+              <!-- Direct POST to FormSubmit.co with reCAPTCHA (captcha is enabled naturally) -->
+              <form id="direct-booking-form" class="booking-form"
+                action="https://formsubmit.co/contact@poweredrightworks.com" method="POST">
+
+                <input type="hidden" name="_subject" value="New Appliance Installation Booking Request">
+
+                <div class="booking-form-inputs">
+                  <div class="form-group">
+                    <label for="booking-name">Full Name</label>
+                    <input type="text" id="booking-name" name="Full Name" class="form-input" placeholder="Your Name"
+                      required>
+                  </div>
+                  <div class="form-group">
+                    <label for="booking-phone">Phone Number</label>
+                    <input type="tel" id="booking-phone" name="Phone Number" class="form-input"
+                      placeholder="Your Number" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="booking-email">Email Address</label>
+                    <input type="email" id="booking-email" name="Email Address" class="form-input"
+                      placeholder="Your Email" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="booking-address">Property Address</label>
+                    <input type="text" id="booking-address" name="Property Address" class="form-input"
+                      placeholder="Property Address" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="booking-appliance">Appliance Brand & Model</label>
+                    <input type="text" id="booking-appliance" name="Appliance Model" class="form-input"
+                      placeholder="e.g. Bosch Series 4 Oven" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="booking-service">Service Required</label>
+                    <select id="booking-service" name="Service Category" class="form-input"
+                      style="background-color: #0d0e12; border-radius: 50px;" required>
+                      <option value="" disabled selected>Select service category</option>
+                      <option value="Electric Cooker/Hob Installation">Electric Cooker & Hob</option>
+                      <option value="Single/Double Oven Connection">Single / Double Oven</option>
+                      <option value="Integrated Washing Machine Hookup">Integrated Washing Machine / Dryer</option>
+                      <option value="Integrated Dishwasher Connection">Integrated Dishwasher</option>
+                      <option value="Integrated Fridge/Freezer Integration">Integrated Fridge / Freezer</option>
+                      <option value="Cabinet Integration/Hinges Adjustment">Cabinet Door Alignment & Hinges</option>
+                      <option value="Electrical Sockets & dedicated Cabling">Dedicated Sockets & Cabling</option>
+                    </select>
+                  </div>
+                  <div class="form-group form-full-width">
+                    <label for="booking-date">Preferred Installation Date</label>
+                    <input type="date" id="booking-date" name="Preferred Installation Date" class="form-input" required>
+                  </div>
+                  <div class="form-group form-full-width">
+                    <label for="booking-info">Additional Information</label>
+                    <input type="text" id="booking-info" name="Additional Details" class="form-input"
+                      placeholder="Details about extraction panels, pipe access or special timelines">
+                  </div>
+                </div>
+
+                <div class="booking-checkbox-group">
+                  <input type="checkbox" id="booking-agree" name="Contact Consent Checkbox" value="Agreed" required>
+                  <label for="booking-agree">I agree to be contacted regarding my enquiry.</label>
+                </div>
+
+                <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-top: 15px;">
+                  <button type="submit" class="form-submit-capsule">Book Installation</button>
+                  <a href="tel:+447428259945" class="action-btn-home btn-glass-capsule" style="padding: 13px 30px;">Call
+                    Now</a>
+                </div>
+              </form>
+            </div>
+
+            <div class="booking-footer-card">
+              <span>Phone: <strong>+44 7428 259945</strong></span>
+              <span>Email: <strong>contact@poweredrightworks.com</strong></span>
+              <span>Service Areas: <strong>London & Kent</strong></span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- PERSISTENT FOOTER FOR HOME TAB -->
+      <footer>
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="Graphics/Powered Right Works Logo.png" alt="Powered Right Works Logo" class="footer-logo">
+            <p style="font-size: 0.85rem; color: var(--text-secondary); max-width: 250px;">
+              Professional Kitchen Appliance Installation & Electrical Solutions.
+            </p>
+            <div class="footer-socials">
+              <a href="https://www.facebook.com/people/Powered-Right-Electrical-services/61588927827583/"
+                target="_blank" class="social-icon-link" title="Follow us on Facebook">
+                <img src="Graphics/Facebook.png" alt="Facebook" class="social-icon-img">
+              </a>
+              <a href="https://www.instagram.com/powered_right" target="_blank" class="social-icon-link"
+                title="Follow us on Instagram">
+                <img src="Graphics/Instagram.png" alt="Instagram" class="social-icon-img">
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-title">Quick Links</span>
+            <ul class="footer-links">
+              <li><a class="footer-link" data-tab="home">Home</a></li>
+              <li><a class="footer-link" data-tab="services">Services</a></li>
+              <li><a class="footer-link" data-tab="areas">Coverage</a></li>
+              <li><a class="footer-link" data-tab="aboutme">About Me</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-title">Contact Us</span>
+            <ul class="footer-links">
+              <li><a href="tel:+447428259945" class="footer-link">+44 7428 259945</a></li>
+              <li><a href="mailto:contact@poweredrightworks.com" class="footer-link"
+                  style="word-break: break-all;">contact@poweredrightworks.com</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-title">Coverage</span>
+            <ul class="footer-links">
+              <li style="color: var(--text-secondary); font-size: 0.9rem;">London</li>
+              <li style="color: var(--text-secondary); font-size: 0.9rem;">Kent</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; Powered Right Works. All Rights Reserved.</span>
+          <span style="display: flex; gap: 15px;">
+            <a href="tel:+447428259945" style="color: var(--text-muted); text-decoration: none;">Call Now</a> •
+            <a href="https://wa.me/447428259945" target="_blank"
+              style="color: var(--text-muted); text-decoration: none;">WhatsApp Support</a>
+          </span>
+        </div>
+        <div class="footer-credits">
+          This Website is designed by <a href="https://www.facebook.com/people/Wise-Commerce/61589520981381/"
+            target="_blank" class="footer-credits-link">Wise Commerce Team</a>
+        </div>
+      </footer>
+    </section>
+
+    <!-- === B. SERVICES TAB (DETAILED CARDS WITH INTERACTIVE SWITCHER) === -->
+    <section id="services" class="tab-content">
+      <div class="container">
+        <div class="services-layout">
+
+          <div class="services-intro glass-panel reveal-on-scroll">
+            <span class="capsule-tag blue" style="margin-bottom: 5px;">Lead Installation Scope</span>
+            <h1 style="font-size: 2.5rem; text-transform: uppercase; margin-bottom: 10px;">Our Installation Services
+            </h1>
+            <p style="color: var(--text-secondary); font-weight: 300; font-size: 1.05rem;">
+              Click the appliance categories below to inspect custom installation steps, safety compliance
+              specifications, and water/electrical wiring requirements.
+            </p>
+          </div>
+
+          <!-- Interactive Selector Widget Grid -->
+          <div class="services-switcher-container">
+
+            <!-- Left Side: Interactive Selector Buttons -->
+            <div class="services-switcher-buttons reveal-on-scroll">
+              <button class="service-switcher-btn active" data-service="cookers">⚡ Cooker & Hob</button>
+              <button class="service-switcher-btn" data-service="ovens">⚡ Single & Double Ovens</button>
+              <button class="service-switcher-btn" data-service="dishwashers">💧 Integrated Dishwashers</button>
+              <button class="service-switcher-btn" data-service="laundry">💧 Washing Machines & Dryers</button>
+              <button class="service-switcher-btn" data-service="refrigeration">❄ Integrated Refrigeration</button>
+              <button class="service-switcher-btn" data-service="cabling">🔌 Cabling & Commissioning</button>
+            </div>
+
+            <!-- Right Side: Details Display Panel -->
+            <div class="service-switcher-detail-panel reveal-on-scroll" id="service-detail-display">
+              <h3 class="service-card-title">⚡ Cooker & Hob Installation</h3>
+              <p class="service-card-desc">
+                Professional integration, alignment, and wiring for induction, ceramic, and electric hobs and cookers.
+                We ensure safety isolation clearances are fully compliant with UK rules and cabinetry surfaces are
+                protected.
+              </p>
+              <ul class="service-card-specs">
+                <li>Dedicated cabling ring load assessment</li>
+                <li>Heat shielding seals and structural brackets adjustment</li>
+                <li>Compliant heavy-duty cooker isolator switch wiring</li>
+                <li>Safety verification check and terminal connection testing</li>
+              </ul>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PERSISTENT FOOTER FOR SERVICES TAB -->
+      <footer>
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="Graphics/Powered Right Works Logo.png" alt="Powered Right Works Logo" class="footer-logo">
+            <p style="font-size: 0.85rem; color: var(--text-secondary); max-width: 250px;">
+              Professional Kitchen Appliance Installation & Electrical Solutions.
+            </p>
+            <div class="footer-socials">
+              <a href="https://www.facebook.com/people/Powered-Right-Electrical-services/61588927827583/"
+                target="_blank" class="social-icon-link" title="Follow us on Facebook">
+                <img src="Graphics/Facebook.png" alt="Facebook" class="social-icon-img">
+              </a>
+              <a href="https://www.instagram.com/powered_right" target="_blank" class="social-icon-link"
+                title="Follow us on Instagram">
+                <img src="Graphics/Instagram.png" alt="Instagram" class="social-icon-img">
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-title">Quick Links</span>
+            <ul class="footer-links">
+              <li><a class="footer-link" data-tab="home">Home</a></li>
+              <li><a class="footer-link" data-tab="services">Services</a></li>
+              <li><a class="footer-link" data-tab="areas">Coverage</a></li>
+              <li><a class="footer-link" data-tab="aboutme">About Me</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-title">Contact Us</span>
+            <ul class="footer-links">
+              <li><a href="tel:+447428259945" class="footer-link">+44 7428 259945</a></li>
+              <li><a href="mailto:contact@poweredrightworks.com" class="footer-link"
+                  style="word-break: break-all;">contact@poweredrightworks.com</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-title">Coverage</span>
+            <ul class="footer-links">
+              <li style="color: var(--text-secondary); font-size: 0.9rem;">London</li>
+              <li style="color: var(--text-secondary); font-size: 0.9rem;">Kent</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; Powered Right Works. All Rights Reserved.</span>
+          <span style="display: flex; gap: 15px;">
+            <a href="tel:+447428259945" style="color: var(--text-muted); text-decoration: none;">Call Now</a> •
+            <a href="https://wa.me/447428259945" target="_blank"
+              style="color: var(--text-muted); text-decoration: none;">WhatsApp Support</a>
+          </span>
+        </div>
+        <div class="footer-credits">
+          This Website is designed by <a href="https://www.facebook.com/people/Wise-Commerce/61589520981381/"
+            target="_blank" class="footer-credits-link">Wise Commerce Team</a>
+        </div>
+      </footer>
+    </section>
+
+    <!-- === C. AREAS COVERAGE TAB === -->
+    <section id="areas" class="tab-content">
+      <div class="container">
+        <div class="areas-layout">
+
+          <div class="areas-info glass-panel reveal-on-scroll">
+            <span class="capsule-tag blue" style="align-self: flex-start; margin-bottom: 5px;">Electrical Services
+              Network</span>
+            <h1 class="areas-main-title">Coverage Area<br><span class="accent-glow">London & Kent</span></h1>
+            <p style="color: var(--text-secondary); font-weight: 300;">
+              Powered Right Electrical Services proudly serves residential clients, property managers, builders, and
+              designers across all districts of London and Kent. We bring professional tools and standards straight to
+              your property.
+            </p>
+
+            <div class="areas-grid">
+              <div class="area-card reveal-on-scroll">
+                <h3 class="area-card-title">London</h3>
+                <ul class="area-list">
+                  <li class="area-item">Central London</li>
+                  <li class="area-item">North London</li>
+                  <li class="area-item">South London</li>
+                  <li class="area-item">East London</li>
+                  <li class="area-item">West London</li>
+                </ul>
+              </div>
+
+              <div class="area-card reveal-on-scroll">
+                <h3 class="area-card-title">Kent</h3>
+                <ul class="area-list">
+                  <li class="area-item">Rochester & Maidstone</li>
+                  <li class="area-item">Canterbury & Dover</li>
+                  <li class="area-item">Sevenoaks & Tonbridge</li>
+                  <li class="area-item">Ramsgate & Margate</li>
+                  <li class="area-item">Surrounding Towns</li>
+                </ul>
+              </div>
+            </div>
+
+            <p class="areas-subtext">
+              Don't see your specific town listed? We cover all surrounding regions and nearby residential neighborhoods
+              throughout Kent and London. Contact us to verify coverage.
+            </p>
+          </div>
+
+          <div class="areas-partners glass-panel reveal-on-scroll"
+            style="align-self: stretch; display: flex; flex-direction: column; justify-content: center; gap: 30px;">
+            <span class="capsule-tag accent" style="align-self: flex-start; margin-bottom: 5px;">Residential &
+              Commercial Partners</span>
+            <h2 style="font-size: 1.8rem; text-transform: uppercase;">Who We Work With</h2>
+
+            <div class="service-grid" style="grid-template-columns: 1fr 1fr; gap: 14px;">
+              <div class="service-item"><span class="service-item-check"
+                  style="color: var(--accent-blue);">✦</span>Homeowners</div>
+              <div class="service-item"><span class="service-item-check"
+                  style="color: var(--accent-blue);">✦</span>Property Developers</div>
+              <div class="service-item"><span class="service-item-check"
+                  style="color: var(--accent-blue);">✦</span>Landlords</div>
+              <div class="service-item"><span class="service-item-check"
+                  style="color: var(--accent-blue);">✦</span>Letting Agencies</div>
+              <div class="service-item"><span class="service-item-check"
+                  style="color: var(--accent-blue);">✦</span>Renovation Shops</div>
+              <div class="service-item"><span class="service-item-check"
+                  style="color: var(--accent-blue);">✦</span>Interior Designers</div>
+              <div class="service-item"><span class="service-item-check"
+                  style="color: var(--accent-blue);">✦</span>Builders & Contractors</div>
+              <div class="service-item"><span class="service-item-check"
+                  style="color: var(--accent-blue);">✦</span>Property Managers</div>
+            </div>
+
+            <div
+              style="background: rgba(255, 255, 255, 0.015); border: 1px solid var(--border-glass); border-radius: 16px; padding: 20px; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.02);">
+              <h4 style="color: #fff; font-size: 1.05rem; margin-bottom: 6px; font-weight: 600;">Flexible Project
+                Appointments</h4>
+              <p style="color: var(--text-secondary); font-size: 0.9rem; font-weight: 300;">We offer reliable scheduled
+                appointments, clear communication, and work around your restoration, moving, or kitchen building
+                timelines.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PERSISTENT FOOTER FOR AREAS TAB -->
+      <footer>
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="Graphics/Powered Right Works Logo.png" alt="Powered Right Works Logo" class="footer-logo">
+            <p style="font-size: 0.85rem; color: var(--text-secondary); max-width: 250px;">
+              Professional Kitchen Appliance Installation & Electrical Solutions.
+            </p>
+            <div class="footer-socials">
+              <a href="https://www.facebook.com/people/Powered-Right-Electrical-services/61588927827583/"
+                target="_blank" class="social-icon-link" title="Follow us on Facebook">
+                <img src="Graphics/Facebook.png" alt="Facebook" class="social-icon-img">
+              </a>
+              <a href="https://www.instagram.com/powered_right" target="_blank" class="social-icon-link"
+                title="Follow us on Instagram">
+                <img src="Graphics/Instagram.png" alt="Instagram" class="social-icon-img">
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-title">Quick Links</span>
+            <ul class="footer-links">
+              <li><a class="footer-link" data-tab="home">Home</a></li>
+              <li><a class="footer-link" data-tab="services">Services</a></li>
+              <li><a class="footer-link" data-tab="areas">Coverage</a></li>
+              <li><a class="footer-link" data-tab="aboutme">About Me</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-title">Contact Us</span>
+            <ul class="footer-links">
+              <li><a href="tel:+447428259945" class="footer-link">+44 7428 259945</a></li>
+              <li><a href="mailto:contact@poweredrightworks.com" class="footer-link"
+                  style="word-break: break-all;">contact@poweredrightworks.com</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-title">Coverage</span>
+            <ul class="footer-links">
+              <li style="color: var(--text-secondary); font-size: 0.9rem;">London</li>
+              <li style="color: var(--text-secondary); font-size: 0.9rem;">Kent</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; Powered Right Works. All Rights Reserved.</span>
+          <span style="display: flex; gap: 15px;">
+            <a href="tel:+447428259945" style="color: var(--text-muted); text-decoration: none;">Call Now</a> •
+            <a href="https://wa.me/447428259945" target="_blank"
+              style="color: var(--text-muted); text-decoration: none;">WhatsApp Support</a>
+          </span>
+        </div>
+        <div class="footer-credits">
+          This Website is designed by <a href="https://www.facebook.com/people/Wise-Commerce/61589520981381/"
+            target="_blank" class="footer-credits-link">Wise Commerce Team</a>
+        </div>
+      </footer>
+    </section>
+
+    <!-- === D. ABOUT ME TAB (SPLIT CAPSULES WITH CLEAR CENTER) === -->
+    <section id="aboutme" class="tab-content">
+      <div class="container aboutme-container">
+
+        <div class="aboutme-layout-split">
+
+          <!-- LEFT CAPSULE COLUMN -->
+          <div class="aboutme-left glass-panel reveal-on-scroll">
+            <span class="capsule-tag blue" style="align-self: flex-start;">Lead Installation Specialist</span>
+            <h1 class="aboutme-name">Osama</h1>
+            <p style="color: var(--text-secondary); font-weight: 300; font-size: 1rem;">
+              As the owner and lead installation specialist of **Powered Right Electrical Services**, I focus on
+              delivering high-end domestic kitchen appliance installations and compliant electrical connections.
+            </p>
+            <p style="color: var(--text-secondary); font-weight: 300; font-size: 1rem;">
+              Every connection is done to UK safety regulations (BS 7671), double-checked, and safely verified. I
+              combine clean cabling, solid plumbing feeds, and precision cabinetry integration to ensure your appliances
+              operate perfectly and integrate seamlessly.
+            </p>
+
+            <div class="aboutme-details-grid">
+              <div class="detail-item">
+                <span class="detail-label">Lead Installer</span>
+                <span class="detail-val">Osama</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Direct Line</span>
+                <a href="tel:+447428259945" class="detail-val">+44 7428 259945</a>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Email Support</span>
+                <a href="mailto:contact@poweredrightworks.com" class="detail-val"
+                  style="word-break: break-all;">contact@poweredrightworks.com</a>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Coverage Region</span>
+                <span class="detail-val">London & Kent, UK</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT CAPSULE COLUMN -->
+          <div class="aboutme-right glass-panel reveal-on-scroll">
+            <span class="capsule-tag accent" style="align-self: flex-start;">Our Code of Quality</span>
+            <h2 style="font-size: 1.8rem; text-transform: uppercase;">Our Brand Values</h2>
+
+            <div class="values-grid">
+              <div class="value-card">
+                <div class="value-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                    viewBox="0 0 16 16">
+                    <path
+                      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z" />
+                  </svg>
+                </div>
+                <div class="value-info">
+                  <h4 class="value-title">Precision Alignment</h4>
+                  <p class="value-desc">No sloppy fitting. Appliance doors are perfectly aligned, hinges adjusted, and
+                    elements levelled flush inside cabinets.</p>
+                </div>
+              </div>
+
+              <div class="value-card">
+                <div class="value-icon" style="color: var(--accent-blue);">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                    viewBox="0 0 16 16">
+                    <path
+                      d="M5.52.359A.5.5 0 0 1 6 0h4a.5.5 0 0 1 .474.358L11.9 5H14.5a.5.5 0 0 1 .496.562l-1.5 12A.5.5 0 0 1 13 18H3a.5.5 0 0 1-.496-.438l-1.5-12A.5.5 0 0 1 1.5 5h2.6l1.42-4.641zM4.15 6l1.25 10h5.2l1.25-10H4.15z" />
+                  </svg>
+                </div>
+                <div class="value-info">
+                  <h4 class="value-title">Safety First (BS 7671)</h4>
+                  <p class="value-desc">All connection rings, isolation switches, cables, and testing protocols are
+                    fully compliant with UK domestic electrical rules.</p>
+                </div>
+              </div>
+
+              <div class="value-card">
+                <div class="value-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                    viewBox="0 0 16 16">
+                    <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z" />
+                    <path
+                      d="M10.854 5.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7.5 7.793l2.646-2.647a.5.5 0 0 1 .708 0z" />
+                  </svg>
+                </div>
+                <div class="value-info">
+                  <h4 class="value-title">Complete Clean Work</h4>
+                  <p class="value-desc">We tidy cabling, inspect drainage/joints for leaks, clean up packaging and dust,
+                    and demo the product before signing off.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PERSISTENT FOOTER FOR ABOUT ME TAB -->
+      <footer>
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="Graphics/Powered Right Works Logo.png" alt="Powered Right Works Logo" class="footer-logo">
+            <p style="font-size: 0.85rem; color: var(--text-secondary); max-width: 250px;">
+              Professional Kitchen Appliance Installation & Electrical Solutions.
+            </p>
+            <div class="footer-socials">
+              <a href="https://www.facebook.com/people/Powered-Right-Electrical-services/61588927827583/"
+                target="_blank" class="social-icon-link" title="Follow us on Facebook">
+                <img src="Graphics/Facebook.png" alt="Facebook" class="social-icon-img">
+              </a>
+              <a href="https://www.instagram.com/powered_right" target="_blank" class="social-icon-link"
+                title="Follow us on Instagram">
+                <img src="Graphics/Instagram.png" alt="Instagram" class="social-icon-img">
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-title">Quick Links</span>
+            <ul class="footer-links">
+              <li><a class="footer-link" data-tab="home">Home</a></li>
+              <li><a class="footer-link" data-tab="services">Services</a></li>
+              <li><a class="footer-link" data-tab="areas">Coverage</a></li>
+              <li><a class="footer-link" data-tab="aboutme">About Me</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-title">Contact Us</span>
+            <ul class="footer-links">
+              <li><a href="tel:+447428259945" class="footer-link">+44 7428 259945</a></li>
+              <li><a href="mailto:contact@poweredrightworks.com" class="footer-link"
+                  style="word-break: break-all;">contact@poweredrightworks.com</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-title">Coverage</span>
+            <ul class="footer-links">
+              <li style="color: var(--text-secondary); font-size: 0.9rem;">London</li>
+              <li style="color: var(--text-secondary); font-size: 0.9rem;">Kent</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; Powered Right Works. All Rights Reserved.</span>
+          <span style="display: flex; gap: 15px;">
+            <a href="tel:+447428259945" style="color: var(--text-muted); text-decoration: none;">Call Now</a> •
+            <a href="https://wa.me/447428259945" target="_blank"
+              style="color: var(--text-muted); text-decoration: none;">WhatsApp Support</a>
+          </span>
+        </div>
+        <div class="footer-credits">
+          This Website is designed by <a href="https://www.facebook.com/people/Wise-Commerce/61589520981381/"
+            target="_blank" class="footer-credits-link">Wise Commerce Team</a>
+        </div>
+      </footer>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
